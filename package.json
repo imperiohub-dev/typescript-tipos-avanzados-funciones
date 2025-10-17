@@ -1,0 +1,29 @@
+{
+  "name": "typescript-tipos-avanzados-funciones",
+  "version": "1.0.0",
+  "description": "Curso de TypeScript: Tipos Avanzados y Funciones",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/imperiohub-dev/typescript-tipos-avanzados-funciones.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/imperiohub-dev/typescript-tipos-avanzados-funciones/issues"
+  },
+  "homepage": "https://github.com/imperiohub-dev/typescript-tipos-avanzados-funciones#readme",
+  "dependencies": {
+    "@capacitor/camera": "^7.0.2",
+    "@faker-js/faker": "^10.1.0"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
